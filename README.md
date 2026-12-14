@@ -1,20 +1,29 @@
-<h1 align="center">Hi 👋, I'm Mathieu</h1>
-<h3 align="center">Data scientist from France</h3>
+# Mathieu Preux
 
-- 🔭 I’m currently working on **Piaffnet - a birdsong classifier**
+Sound designer, audio programmer and sound artist.
+Data product builder.
 
-- 🌱 I’m currently learning **Torchaudio**
+I work where audio, data, machine learning and interaction meet. Some of it ends up in a museum, some of it in production.
 
-- 👨‍💻 All of my projects are available at [https://mathieupreux.com/](https://mathieupreux.com/)
+## Data and AI
 
-- 📫 How to reach me **Mathieupreux1@gmail.com**
+Product data at Dailymotion (Paris). I build data and AI products end to end, from the product question to production: search ranking, in-video engagement data, A/B testing tools, AI skills and agents used daily by the data team.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/mathieu-preux/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/mathieu-preux/" height="30" width="40" /></a>
-</p>
+My specialty is measuring whether a search, recommendation or AI product actually works (golden datasets, LLM judges, A/B tests), then shipping the fix.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Sound, machines and living things
 
+- **Fun(n)ga** (2024): autonomous sound installation on how sound affects fungal growth. Data ingestion and monitoring, safeguards, generative audio. Shown at Ars Electronica.
+- **Piaffnet** (2023): birdsong classifier, CNN on spectrograms, 34 species. → [birdsong-website](https://github.com/BeefCheek/birdsong-website)
+- **Hystérésia** (2022-2023): listening station for zombie satellites. Real-time signal detection (FFT, SVM) and denoising. Shown at MUDAC, Lausanne.
+- **Ichtyodisco** (2020): generative composition driven by real-time fish tracking. → [ichtyodisco](https://github.com/BeefCheek/ichtyodisco)
 
+More projects and commissions (Piaget, Lacoste, France TV Slash) on [mathieupreux.com](https://mathieupreux.com).
+
+## Background
+
+Master's in Sound Design at IRCAM. Independent sound designer and artist since 2020. Lead Teacher in Data Science at Le Wagon in 2024.
+
+## Contact
+
+[mathieupreux.com](https://mathieupreux.com) · [LinkedIn](https://www.linkedin.com/in/mathieu-preux) · [Instagram](https://www.instagram.com/mathieupreux/) · mathieupreux1@gmail.com
