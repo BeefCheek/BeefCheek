@@ -14,7 +14,7 @@ My specialty is measuring whether a search, recommendation or AI product actuall
 ## Sound, machines and living things
 
 - **Fun(n)ga** (2024): autonomous sound installation on how sound affects fungal growth. Data ingestion and monitoring, safeguards, generative audio. Shown at Ars Electronica.
-- **Piaffnet** (2023): birdsong classifier, CNN on spectrograms, 34 species. → [birdsong-website](https://github.com/BeefCheek/birdsong-website)
+- **Piaffnet** (2023): birdsong classifier, CNN on mel spectrograms (TensorFlow), 34 species. Team of 4. → [birdsong_classifier](https://github.com/PiaffNet/birdsong_classifier) · [demo site](https://github.com/BeefCheek/birdsong-website)
 - **Hystérésia** (2022-2023): listening station for zombie satellites. Real-time signal detection (FFT, SVM) and denoising. Shown at MUDAC, Lausanne.
 - **Ichtyodisco** (2020): generative composition driven by real-time fish tracking. → [ichtyodisco](https://github.com/BeefCheek/ichtyodisco)
 
